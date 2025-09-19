@@ -4,8 +4,8 @@ import cam from '../assets/cam.png'
 
 const Profile = () => {
   return (
-        <div className=' w-full min-h-screen flex justify-center items-center  bg-gray-100 '>
-        <div className=' h-full w-[375px] min-h-[812px]  flex flex-col border border-gray-200  mt-10 mb-10 '>
+        <div className=' w-full h-screen flex justify-center items-center mt-10 mb-10  '>
+        <div className=' h-full w-[375px]   flex flex-col border border-gray-200  '>
             {/* Header */}
             <header className='w-full p-5 bg-white '>
                 <h1 className='text-[15px] font-medium text-[#1D2226]'>Account Settings</h1>

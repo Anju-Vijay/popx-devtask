@@ -1,4 +1,4 @@
-import React from 'react'
+import {Link} from "react-router-dom";
 
 const Login = () => {
   return (
@@ -16,7 +16,7 @@ const Login = () => {
                         <label className='absolute bg-white px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600' htmlFor="">Password</label>
                         <input type="password" className='w-full rounded-md border border-gray-300 px-3 py-2 text-sm  ' placeholder='Enter password'/>
                     </div>
-                    <button className='w-full bg-purple-200 text-white font-semibold p-2 bg-blue-700 cursor-pointer rounded text-white   '>Login</button>
+                    <Link to='/profile'><button className='w-full bg-purple-200 text-white font-semibold p-2 bg-blue-700 cursor-pointer rounded text-white hover:bg-purple-800  '>Login</button></Link>
                 </form>
             </div>
         </div>

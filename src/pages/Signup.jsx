@@ -1,4 +1,5 @@
 import {Link} from "react-router-dom";
+import InputFields from "../components/InputFields";
 
 const Signup = () => {
   return (
@@ -10,72 +11,11 @@ const Signup = () => {
           </h1>
           <form action="" className="w-full flex flex-col h-full">
             <div className="flex flex-col gap-4 flex-1">
-              <div className="relative ">
-                <label
-                  className="absolute bg-[#F5F5FF] px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600"
-                  htmlFor=""
-                >
-                  Full Name
-                </label>
-                <input
-                  type="email"
-                  className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm  "
-                  placeholder="Enter Full Name"
-                />
-              </div>
-              <div className=" relative">
-                <label
-                  className="absolute bg-[#F5F5FF] px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600"
-                  htmlFor=""
-                >
-                  Phone Number
-                </label>
-                <input
-                  type="email"
-                  className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm  "
-                  placeholder="Enter Phone Number"
-                />
-              </div>
-
-              <div className=" relative">
-                <label
-                  className="absolute bg-[#F5F5FF] px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600"
-                  htmlFor=""
-                >
-                  Email Address
-                </label>
-                <input
-                  type="email"
-                  className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm  "
-                  placeholder="Enter email address"
-                />
-              </div>
-              <div className="flex-flex-col relative">
-                <label
-                  className="absolute bg-[#F5F5FF] px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600"
-                  htmlFor=""
-                >
-                  Password
-                </label>
-                <input
-                  type="password"
-                  className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm  "
-                  placeholder="Enter password"
-                />
-              </div>
-              <div className=" relative">
-                <label
-                  className="absolute bg-[#F5F5FF] px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600"
-                  htmlFor=""
-                >
-                  Company Name
-                </label>
-                <input
-                  type="email"
-                  className="w-full rounded-md border border-gray-300 px-3 py-2 text-sm  "
-                  placeholder="Enter Your Company Name"
-                />
-              </div>
+                <InputFields type={'text'} placeholder={'Enter your fullname'} title={'Full Name'}/>
+                <InputFields type={'tel'} placeholder={'Enter your Phone number'} title={'Phone Number'}/>
+                <InputFields type={'email'} placeholder={'Enter your email'} title={'Email Address'}/>
+                <InputFields type={'password'} placeholder={'Enter password'} title={'Password'}/>
+                <InputFields type={'text'} placeholder={'Enter your company name'} title={'Company Name'}/>
               <div className="flex flex-col gap-2">
                 <p className="text-sm text-gray-800">
                   Are you an Agency?<span className="text-red-600 ml-1">*</span>

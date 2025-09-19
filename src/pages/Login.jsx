@@ -1,4 +1,5 @@
 import {Link} from "react-router-dom";
+import InputFields from "../components/InputFields";
 
 const Login = () => {
   return (
@@ -8,14 +9,8 @@ const Login = () => {
                 <h1 className='font-bold text-2xl text-gray-900'>Signin to your PopX account</h1>
                 <p className='text-sm text-gray-500'>Lorem ipsum dolor sit amet,<br/>consectur adipiscing elit.</p>
                 <form action="" className='w-full mt-6 flex flex-col gap-4'>
-                    <div className=' relative'>
-                        <label className='absolute bg-white px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600' htmlFor="">Email Address</label>
-                        <input type="email"  className='w-full rounded-md border border-gray-300 px-3 py-2 text-sm  ' placeholder='Enter email address'/>
-                    </div>
-                    <div className='flex-flex-col relative'>
-                        <label className='absolute bg-white px-2 left-3 top-[-10px]  text-sm font-medium text-purple-600' htmlFor="">Password</label>
-                        <input type="password" className='w-full rounded-md border border-gray-300 px-3 py-2 text-sm  ' placeholder='Enter password'/>
-                    </div>
+                    <InputFields type={'email'} placeholder={'Enter your email'} title={'Email Address'}/>
+                    <InputFields type={'password'} placeholder={'Enter password'} title={'Password'}/>
                     <Link to='/profile'><button className='w-full bg-purple-200 text-white font-semibold p-2 bg-blue-700 cursor-pointer rounded text-white hover:bg-purple-800  '>Login</button></Link>
                 </form>
             </div>
